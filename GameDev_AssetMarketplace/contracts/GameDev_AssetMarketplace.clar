@@ -77,7 +77,6 @@
         license-terms: (string-utf8 200)
     }
 )
-
 ;; Direct Offers
 (define-map offers
     { offer-id: uint }
