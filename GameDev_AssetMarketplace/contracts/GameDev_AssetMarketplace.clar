@@ -525,7 +525,6 @@
         (ok true)
     )
 )
-
 ;; Verify asset
 (define-public (verify-asset (asset-id uint))
     (let
