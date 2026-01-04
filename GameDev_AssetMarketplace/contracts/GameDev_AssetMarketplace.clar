@@ -112,7 +112,6 @@
         created-at: uint
     }
 )
-
 ;; Sales history
 (define-map sales-history
     { sale-id: uint }
