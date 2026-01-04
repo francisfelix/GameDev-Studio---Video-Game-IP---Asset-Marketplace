@@ -102,7 +102,6 @@
     { creator: principal }
     { verified: bool, verification-date: uint }
 )
-
 ;; Asset collections (for bundled assets)
 (define-map collections
     { collection-id: uint }
