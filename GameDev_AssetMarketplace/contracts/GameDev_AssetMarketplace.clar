@@ -240,7 +240,6 @@
         (ok asset-id)
     )
 )
-
 ;; List asset for sale
 (define-public (list-asset 
     (asset-id uint)
