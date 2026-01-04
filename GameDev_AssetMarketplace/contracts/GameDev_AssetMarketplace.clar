@@ -548,7 +548,6 @@
         (ok true)
     )
 )
-
 ;; Pause/unpause marketplace
 (define-public (toggle-marketplace-pause)
     (begin
