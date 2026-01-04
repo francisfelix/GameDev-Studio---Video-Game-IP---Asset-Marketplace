@@ -540,7 +540,6 @@
         (ok true)
     )
 )
-
 ;; Update platform wallet
 (define-public (update-platform-wallet (new-wallet principal))
     (begin
