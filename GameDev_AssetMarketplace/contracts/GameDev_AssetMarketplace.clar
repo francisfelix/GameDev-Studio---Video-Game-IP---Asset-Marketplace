@@ -363,7 +363,6 @@
         (ok true)
     )
 )
-
 ;; Make an offer
 (define-public (make-offer 
     (asset-id uint)
