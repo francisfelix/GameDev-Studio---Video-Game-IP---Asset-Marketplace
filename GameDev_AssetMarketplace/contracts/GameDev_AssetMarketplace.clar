@@ -449,7 +449,6 @@
         (ok true)
     )
 )
-
 ;; Reject offer
 (define-public (reject-offer (offer-id uint))
     (let
