@@ -291,7 +291,6 @@
         (ok true)
     )
 )
-
 ;; Purchase asset
 (define-public (purchase-asset (listing-id uint))
     (let
