@@ -482,7 +482,6 @@
         (ok true)
     )
 )
-
 ;; Transfer asset directly (gift)
 (define-public (transfer-asset (asset-id uint) (recipient principal))
     (let
